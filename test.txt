@@ -1,2 +1,2 @@
 this is test file
-line 1
+line 1 .
